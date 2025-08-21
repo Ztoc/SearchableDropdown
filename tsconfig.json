@@ -12,7 +12,7 @@
     "moduleResolution": "Bundler",
     "resolveJsonModule": true,
     "outDir": "dist",
-    "types": ["vitest/globals", "jest", "node"]
+    "types": ["vitest/globals"]
   },
-  "include": ["src", ".storybook", "vitest.setup.ts"]
+  "include": ["src", ".storybook"]
 }
